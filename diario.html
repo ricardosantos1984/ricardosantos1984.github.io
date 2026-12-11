@@ -407,7 +407,7 @@ footer a { font-family: var(--mono); font-size: 0.8rem; }
 <div class="hero compact">
   <div class="inner">
     <div class="page-hero frame">
-      <div class="sys"><span>MOD <b>diário</b></span><span>ENTRADAS <b>86</b></span><span>DIAS <b>21</b></span></div>
+      <div class="sys"><span>MOD <b>diário</b></span><span>ENTRADAS <b>89</b></span><span>DIAS <b>23</b></span></div>
       <h1>Diário de IA</h1>
       <p class="intro">O que fui aprendendo e construindo com inteligência artificial. O dia mais recente está aberto; carrega num dia para ver as entradas.</p>
       <div class="chips" role="group" aria-label="Filtrar por tema">
@@ -426,7 +426,20 @@ footer a { font-family: var(--mono); font-size: 0.8rem; }
     <section id="entradas" aria-labelledby="entradas-t">
       <div class="sec-head"><span class="idx">[01]</span><h2 id="entradas-t">Entradas por dia</h2><span class="rule"></span></div>
       <div>
-      <details class="day" open data-day="2026-11-30">
+      <details class="day" open data-day="2026-12-09">
+        <summary><h3>9 de dezembro</h3><span class="count">1 entrada</span></summary>
+        <ol class="log simple">
+        <li data-tag="Automação"><span class="node"></span><div class="what"><b>Nada se perde com o PC desligado<span class="tag">Automação</span></b><p>O portátil esteve desligado de 3 a 9 de dezembro. O vigia avisou na app e, quando o n8n voltou, as automações em atraso correram todas. A automação das faturas passou a procurar nos últimos 7 dias em vez de 3, por isso as faturas que chegam com o PC desligado são lançadas quando ele volta, sem duplicados.</p></div></li>
+        </ol>
+      </details>
+      <details class="day" data-day="2026-12-03">
+        <summary><h3>3 de dezembro</h3><span class="count">2 entradas</span></summary>
+        <ol class="log simple">
+        <li data-tag="Automação"><span class="node"></span><div class="what"><b>Um vigia para o n8n<span class="tag">Automação</span></b><p>O n8n corre no meu portátil e, se o PC adormece ou se desliga, as automações param sem eu dar por isso. Agora o n8n deixa um sinal de vida na app de 15 em 15 minutos e o GitHub, que não depende do meu PC, confirma-o de hora a hora. Se o sinal falhar mais de 75 minutos, recebo um aviso no telemóvel, e outro quando o n8n volta. Também pus o portátil a nunca hibernar quando está ligado à corrente.</p></div></li>
+        <li data-tag="Site"><span class="node"></span><div class="what"><b>Loja online do Vinho Martírio<span class="tag">Site</span></b><p>Montei com IA a loja online do Vinho Martírio: os dados reais do rótulo, a lenda de Iria, a fotografia da garrafa, a ficha técnica e as encomendas por email. Tem repositório próprio no GitHub e o domínio martirio.pt.</p></div></li>
+        </ol>
+      </details>
+      <details class="day" data-day="2026-11-30">
         <summary><h3>30 de novembro</h3><span class="count">1 entrada</span></summary>
         <ol class="log simple">
         <li data-tag="IA"><span class="node"></span><div class="what"><b>Faturas reencaminhadas de qualquer email da família<span class="tag">IA</span></b><p>A fatura da luz chegou reencaminhada de um email que a automação ainda não conhecia. Passou a aceitá-lo, e a IA leu a fatura e lançou a despesa na app com o PDF anexado. O consumo da fatura bateu certo com a leitura do contador.</p></div></li>
